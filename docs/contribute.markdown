@@ -13,7 +13,7 @@ Task contributors will be invited to join future papers describing newly added t
 
 ## What is the process for contributing?
 
-If you have a task or dataset in mind, we ask that you first reach out to us (contact Neel at [nguha@cs.stanford.edu](nguha@cs.stanford.edu)) with a description of the task and the dataset. Task contributions undergo a review process for both legal correctness and task robustness. We will then work with you to incorporate the dataset into LegalBench.
+If you have a task or dataset in mind, we ask that you first reach out to us (contact Neel at [nguha@cs.stanford.edu](mailto:nguha@cs.stanford.edu)) with a description of the task and the dataset. Task contributions undergo a review process for both legal correctness and task robustness. We will then work with you to incorporate the dataset into LegalBench.
 
 ## Task ideas
 
